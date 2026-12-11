@@ -1,0 +1,8 @@
+
+IOC Type,Indicator,Description,Source,Evidence Status,Handling Notes
+Sender Email,alerta@detran222958,"Email address used by the sender impersonating DETRAN",Email Headers,Observed,"Unusual sender address; do not treat this alone as proof of malicious activity"
+Sender IP,64.176.163.108,"IP address identified in the email headers",Email Headers,Observed,"Sender infrastructure IP; malicious reputation has not been independently established"
+Suspicious URL Hostname,dete4-489991573399.southamerica-east1.run.app,"Actual hostname extracted from the embedded URL",Email Body and URLScan.io,Observed,"Hostname appears after the @ symbol in the submitted URL"
+Destination IPv6,2600:1901:81d5:200::,"IPv6 address associated with the destination hostname in URLScan",URLScan.io,Observed,"Destination IP observed during scanning; not independently confirmed as malicious"
+Suspicious URL (Defanged),hxxps://www[.]google[.]com[.]br-pt-br779020436convitespremium@dete4-489991573399[.]southamerica-east1[.]run[.]app,"Embedded URL using misleading text before the @ symbol",Email Body,Observed,"Defanged for safety; do not open or activate"
+Email Subject,"Comunicado Oficial: Infração com pontuação grave em sua CNH. Código: 790216176","Subject line used to create urgency and impersonate an official notification",Email Headers,Observed,"Supporting investigation artifact rather than a network IOC"
