@@ -86,7 +86,7 @@ The following screenshot is maintained as evidence of the VirusTotal investigati
 The screenshot displays the VirusTotal URL analysis results, including the detection ratio and available URL information.
 
 **GitHub Evidence Location:**:
-`Virus TotalAnalysis/PHIS-994_VirusTotal_URL_Scan.png`
+`Virus Total Analysis/PHIS-994_VirusTotal_URL_Scan.png`
 
 ---
 
