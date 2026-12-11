@@ -121,18 +121,18 @@ It is possible that the page was unavailable, removed or otherwise inaccessible 
 The following screenshots were captured and saved during the URLScan.io investigation.
 
 ### 8.1 URLScan Report Screenshot
-**Filename:** `PHISH-994_URLScan_Report.png`
+**Filename:** `PHIS-994_URLScan_Report.png`
 
 This screenshot provides evidence of the scan results, including the available hostname, IP address, HTTP activity and other technical information.
-![URLScan Report](PHISH-994_URLScan_Report.png)
+![URLScan Report](PHIS-994_URLScan_Report.png)
 
 ### 8.2 Website Screenshot
 
-**Filename:** `PHISH-994_URLScan_Website.png`
+**Filename:** `PHIS-994_URLScan_Website.png`
 
 This screenshot shows the website as rendered during the URLScan.io analysis.
 
-![Scanned Website](PHISH-994_URLScan_Website.png)
+![Scanned Website](PHIS-994_URLScan_Website.png)
 
 ---
 
