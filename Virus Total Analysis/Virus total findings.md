@@ -80,13 +80,13 @@ Together, these observations support the suspicion that the URL is associated wi
 The following screenshot is maintained as evidence of the VirusTotal investigation.
 
 **Evidence Filename:**
-`PHISH-994 VirusTotal URL Scan.png`
+`PHIS-994_VirusTotal_URL_Scan.png`
 
 **Screenshot Description:**
 The screenshot displays the VirusTotal URL analysis results, including the detection ratio and available URL information.
 
 **GitHub Evidence Location:**:
-`Virus TotalAnalysis/PHISH-994 VirusTotal URL Scan.png`
+`Virus TotalAnalysis/PHIS-994_VirusTotal_URL_Scan.png`
 
 ---
 
